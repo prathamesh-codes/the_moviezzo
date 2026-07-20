@@ -5,6 +5,9 @@
   width: 100%;
   display: flex;
   flex-direction: column;
+  
+  background-color: #000; /* Black background */
+  color: #ffd700; /* Yellow text */
 }
 
 /* body{
